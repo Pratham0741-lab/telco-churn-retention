@@ -1,5 +1,7 @@
 # Telco churn: choosing who gets a retention offer by expected value
 
+**Live what-if app:** https://telco-churn-whatif-p0741.streamlit.app (Streamlit Community Cloud; if it has been idle, the first load takes about a minute to wake up)
+
 Predicts which telecom customers will leave, then picks the decision threshold by **expected business value** instead of accuracy. Includes a calibration check, a sensitivity analysis of the cost assumptions, SHAP explanations, an error analysis, a fairness check, survival analysis, a model card and a what-if app. The test set is scored once, at the end.
 
 ## Problem
