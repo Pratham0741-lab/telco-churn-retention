@@ -145,3 +145,5 @@ Then start the app:
 ```bash
 streamlit run app.py
 ```
+
+The files the app reads are committed (the chosen model, `threshold.json`, and the training and validation splits), so it also runs on Streamlit Community Cloud without running the notebook. Point it at `app.py`.

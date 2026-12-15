@@ -1,0 +1,16 @@
+{
+  "chosen_model": "random_forest",
+  "threshold": 0.45,
+  "val_ev": 61900.0,
+  "best_f1_model_at_0.5": "random_forest",
+  "economics": {
+    "offer_cost": 100,
+    "customer_value": 1000,
+    "offer_success_rate": 0.4
+  },
+  "break_even_probability": 0.25,
+  "val_ev_target_everyone": 8700.0,
+  "val_ev_perfect_model": 112200.0,
+  "val_rows": 1409,
+  "val_churners": 374
+}

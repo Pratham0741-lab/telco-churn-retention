@@ -1,4 +1,14 @@
 .venv/
-data/
 .ipynb_checkpoints/
 __pycache__/
+
+# data/ holds the raw CSV and generated files; only what app.py reads is committed.
+data/*
+!data/train.csv
+!data/val.csv
+!data/models/
+data/models/*
+!data/models/random_forest.joblib
+!data/results/
+data/results/*
+!data/results/threshold.json
